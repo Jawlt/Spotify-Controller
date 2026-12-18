@@ -1,0 +1,6 @@
+# build output
+*.o
+Application
+Makefile
+moc_*
+qrc_*.cpp
